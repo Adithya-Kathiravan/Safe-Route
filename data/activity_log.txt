@@ -1,0 +1,7 @@
+[2026-12-11 13:52] SafeRoute system initialized.
+[2026-12-11 13:52] Exported report summary to data/report_summary.txt.
+[2026-12-11 13:53] SafeRoute system initialized.
+[2026-12-11 13:53] Exported report summary to data/report_summary.txt.
+[2026-12-11 13:57] SafeRoute system initialized.
+[2026-12-11 14:00] SafeRoute system initialized.
+[2026-12-14 08:53] SafeRoute system initialized.

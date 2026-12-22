@@ -1,0 +1,22 @@
+=================================================================
+         SAFEROUTE - CAMPUS EMERGENCY REPORT SUMMARY             
+   (Offline Academic Simulation - Do Not Use for Real Dispatch)  
+=================================================================
+Generated On       : 2026-12-11 13:53
+Total Reports      : 2
+Pending Reports    : 1
+Resolved/Closed    : 1
+Resolution Rate    : 50.00% (Rounded Ceiling: 50%)
+-----------------------------------------------------------------
+[1] ID: SR1001 | Category: Medical | Status: Pending
+    Reporter   : Aarav Sharma [SAMPLE] (Roll: AI26001, Dept: B.Tech AI & DS)
+    Location   : Sample Basketball Court
+    Date/Time  : 2026-12-01 10:15
+    Description: Minor ankle sprain during practice (Sample record).
+-----------------------------------------------------------------
+[2] ID: SR1002 | Category: Electrical | Status: Resolved
+    Reporter   : Meera Krishnan [SAMPLE] (Roll: AI26014, Dept: B.Tech AI & DS)
+    Location   : Sample Lab Corridor 2
+    Date/Time  : 2026-12-02 14:30
+    Description: Flickering corridor switchboard noticed (Sample record).
+-----------------------------------------------------------------
